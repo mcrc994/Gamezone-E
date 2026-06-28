@@ -1,0 +1,170 @@
+/* VARIABLES DE DISEÑO */
+:root {
+    --bg-dark-nav: #050508;
+    --bg-dark-body: #0a0a0f;
+    --bg-dark-card: #12121a;
+    --neon-green: #82cd00;
+    --neon-purple: #8a2be2;
+    --text-gray: #a0a0a8;
+    --border-color: #1f1f2e;
+}
+
+/* ESTILOS GENERALES */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-dark-body);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Fuentes Especiales */
+.hero-title, .section-title {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Utilidades de texto y espaciado */
+.text-neon-green { color: var(--neon-green) !important; }
+.bg-neon-green { background-color: var(--neon-green) !important; }
+.text-gray { color: var(--text-gray); }
+.border-secondary-dark { border-color: var(--border-color) !important; }
+.letter-spacing-2 { letter-spacing: 2px; }
+.txt-sm { font-size: 0.9rem; }
+.txt-xs { font-size: 0.8rem; }
+.txt-xxs { font-size: 0.7rem; }
+
+/* NAVBAR */
+.bg-dark-custom {
+    background-color: var(--bg-dark-nav);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+    position: relative;
+    display: inline-block;
+    z-index: 10;     /* Lo pone por encima del fondo del navbar */
+    width: 150px;    /* Reserva el espacio horizontal para que el menú no se encime */
+    height: 50px;    /* Mantiene la altura oficial del navbar */
+}
+
+.nav-logo {
+    position: absolute;
+    top: -85px;      /* Lo sube un poquito para centrar el cuerpo del control */
+    left: 0;
+    height: 300px;   /* ¡Aumenta este número para hacerlo tan grande como quieras! */
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 5px 10px rgba(0, 0, 0, 0.7)); /* Sombra para que resalte sobre el fondo */
+}
+
+
+.navbar-nav .nav-link {
+    color: #ffffff;
+    transition: color 0.3s ease;
+    padding: 0.5rem 1.2rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--neon-green);
+}
+
+.badge-xs {
+    font-size: 0.65rem;
+    padding: 0.25em 0.45em;
+}
+
+.icon-hover {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+.icon-hover:hover {
+    color: var(--neon-green) !important;
+    transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero-section {
+    background: linear-gradient(to right, rgba(10, 10, 15, 0.6) 30%, rgba(10, 10, 15, 0.3)), 
+                url('img/halosfondo.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 80vh;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+/* BOTONES PERSONALIZADOS */
+.btn-neon-green {
+    background-color: var(--neon-green);
+    color: #000000;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-neon-green:hover {
+    background-color: #9bf200;
+    box-shadow: 0 0 15px rgba(130, 205, 0, 0.6);
+    color: #000000;
+}
+
+.btn-outline-purple {
+    background-color: transparent;
+    border: 2px solid var(--neon-purple);
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+.btn-outline-purple:hover {
+    background-color: var(--neon-purple);
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.6);
+    color: #ffffff;
+}
+
+/* SECCIÓN JUEGOS Y TARJETAS */
+.bg-dark-main {
+    background-color: var(--bg-dark-body);
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.bg-dark-card {
+    background-color: var(--bg-dark-card);
+    border: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+
+.game-card {
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), 0 0 10px rgba(130, 205, 0, 0.15);
+}
+
+.game-card .card-img-top {
+    width: 100%;
+    aspect-ratio: 3 / 4;        /* Mantiene la proporción clásica de portada de videojuego */
+    object-fit: cover;         /* Recorta la imagen hacia el centro sin estirarla ni aplastarla */
+    object-position: center;   /* Centra el encuadre del recorte */
+}
+
+.bg-purple-tag {
+    background-color: var(--neon-purple);
+}
+
+/* RESPONSIVE DESIGN ADJUSTMENTS */
+@media (max-width: 991px) {
+    .hero-title { font-size: 2.8rem; }
+    .hero-section { min-height: 60vh; }
+    .hero-content { text-align: center !important; }
+    .hero-content .d-flex { justify-content: center; }
+    .nav-logo { height: 60px; } /* Ajuste del tamaño del logo en móviles */
+}

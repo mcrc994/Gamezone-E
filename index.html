@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Tu mundo gamer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand py-0" href="index.html">
+                <img src="img/logo_gamezon.svg" alt="GameZone Logo" class="nav-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-uppercase fw-semibold txt-sm">
+                    <li class="nav-item"><a class="nav-link text-neon-green" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="catalogo/catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="consolas/consolas.html">Consolas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contacto.html">Contacto</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3 text-white">
+                    <a href="#" class="text-white text-decoration-none"><i class="fa-solid fa-magnifying-glass fs-5 icon-hover"></i></a>
+                    <a href="#" class="text-white text-decoration-none position-relative">
+                        <i class="fa-solid fa-cart-shopping fs-5 icon-hover"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-neon-green text-dark badge-xs">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 hero-content text-start">
+                    <p class="text-uppercase text-white fw-bold mb-1 letter-spacing-2">Bienvenido a</p>
+                    <h1 class="hero-title text-uppercase">GAME<span class="text-neon-green">ZONE</span></h1>
+                    <h3 class="hero-subtitle text-white fw-bold mb-3">Tu mundo gamer en un solo lugar</h3>
+                    <p class="text-gray mb-4 pe-lg-5">Los mejores videojuegos, consolas y accesorios al mejor precio. ¡Vive la experiencia gamer!</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="btn btn-neon-green text-uppercase fw-bold px-4 py-2"><i class="fa-solid fa-gamepad me-2"></i>Ver Catálogo</a>
+                        <a href="#" class="btn btn-outline-purple text-uppercase fw-bold px-4 py-2"><i class="fa-solid fa-tag me-2"></i>Ver Ofertas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5 bg-dark-main">
+        <div class="container text-center mb-5">
+            <h2 class="section-title text-white text-uppercase position-relative d-inline-block px-4">
+                <i class="fa-solid fa-crosshairs text-neon-green me-2"></i>Juegos Destacados<i class="fa-solid fa-crosshairs text-neon-green ms-2"></i>
+            </h2>
+        </div>
+
+        <div class="container">
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
+                
+                <div class="col">
+                    <div class="card game-card h-100 bg-dark-card border-0 text-white">
+                        <img src="img/gowR.jpg" class="card-img-top p-2 rounded-4" alt="God of War Ragnarök">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title text-truncate fw-bold mb-1">God of War Ragnarök</h6>
+                            <div class="d-flex justify-content-center align-items-center gap-2">
+                                <span class="text-neon-green fw-bold">$49.99</span>
+                                <span class="badge bg-purple-tag txt-xxs">PS5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card game-card h-100 bg-dark-card border-0 text-white">
+                        <img src="img/elden.jpg" class="card-img-top p-2 rounded-4" alt="Elden Ring">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title text-truncate fw-bold mb-1">Elden Ring</h6>
+                            <div class="d-flex justify-content-center align-items-center gap-2">
+                                <span class="text-neon-green fw-bold">$59.99</span>
+                                <span class="badge bg-success txt-xxs">PS5/XBOX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card game-card h-100 bg-dark-card border-0 text-white">
+                        <img src="img/rdr2.jpg" class="card-img-top p-2 rounded-4" alt="Red Dead Redemption 2">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title text-truncate fw-bold mb-1">Red Dead Redemption 2</h6>
+                            <div class="d-flex justify-content-center align-items-center gap-2">
+                                <span class="text-neon-green fw-bold">$39.99</span>
+                                <span class="badge bg-primary txt-xxs">PS4/XBOX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card game-card h-100 bg-dark-card border-0 text-white">
+                        <img src="img/spider2.jpg" class="card-img-top p-2 rounded-4" alt="Marvel's Spider-Man 2">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title text-truncate fw-bold mb-1">Marvel's Spider-Man 2</h6>
+                            <div class="d-flex justify-content-center align-items-center gap-2">
+                                <span class="text-neon-green fw-bold">$49.99</span>
+                                <span class="badge bg-purple-tag txt-xxs">PS5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card game-card h-100 bg-dark-card border-0 text-white">
+                        <img src="img/botw.jpg" class="card-img-top p-2 rounded-4" alt="Zelda: Breath of the Wild">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title text-truncate fw-bold mb-1">Zelda: BotW</h6>
+                            <div class="d-flex justify-content-center align-items-center gap-2">
+                                <span class="text-neon-green fw-bold">$59.99</span>
+                                <span class="badge bg-danger txt-xxs">SWITCH</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container mt-5 pt-4 border-top border-secondary-dark">
+            <div class="row g-4 text-white text-center text-md-start">
+                <div class="col-md-3 d-flex flex-column flex-md-row align-items-center gap-3">
+                    <i class="fa-solid fa-truck text-neon-green fs-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold txt-xs text-uppercase">Envíos Rápidos</h6>
+                        <p class="text-gray mb-0 txt-xxs">Recibe tus juegos en la puerta de tu casa.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 d-flex flex-column flex-md-row align-items-center gap-3">
+                    <i class="fa-solid fa-shield-halved text-neon-green fs-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold txt-xs text-uppercase">Pagos Seguros</h6>
+                        <p class="text-gray mb-0 txt-xxs">Compra con confianza con métodos 100% seguros.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 d-flex flex-column flex-md-row align-items-center gap-3">
+                    <i class="fa-solid fa-headset text-neon-green fs-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold txt-xs text-uppercase">Soporte 24/7</h6>
+                        <p class="text-gray mb-0 txt-xxs">Estamos disponibles para ayudarte siempre.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 d-flex flex-column flex-md-row align-items-center gap-3">
+                    <i class="fa-solid fa-gift text-neon-green fs-3"></i>
+                    <div>
+                        <h6 class="mb-0 fw-bold txt-xs text-uppercase">Ofertas Exclusivas</h6>
+                        <p class="text-gray mb-0 txt-xxs">Descuentos y promociones especiales solo para gamers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+		<!--seccion de reproductor de video-->
+		<section class="py-5 bg-dark-main border-top border-secondary-dark">
+    <div class="container text-center">
+        <h2 class="section-title text-neon-green text-uppercase mb-3">Tráiler Destacado de la Semana</h2>
+        <p class="text-gray mb-4 mx-auto" style="max-width: 600px;">
+            Echa un vistazo al avance oficial del lanzamiento más esperado. Disfruta de los gráficos de última generación en máxima resolución.
+        </p>
+       <div class="row justify-content-center">
+    <div class="col-lg-10 col-xl-8">
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-secondary-dark shadow-lg">
+            
+            <video controls preload="metadata" class="w-100 h-100">
+                <source src="video/zelda.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video nativo.
+            </video>
+
+        </div>
+		</div>
+		</div>
+		</div>
+		</div>
+	</section>
+		
+		
+    </main>
+
+    <footer class="bg-dark-custom py-4 text-center text-white border-top border-secondary-dark">
+        <p class="txt-xs text-uppercase tracking-2 mb-3 text-gray">Síguenos en nuestras redes</p>
+        <div class="d-flex justify-content-center gap-4 fs-5">
+            <a href="#" class="text-white icon-hover"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="text-white icon-hover"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="text-white icon-hover"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="text-white icon-hover"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+/* ==========================================================================
+   GAMEZONE - SISTEMA DE DISEÑO FRONTIER (MINIMALISTA & TECNOLÓGICO)
+   ========================================================================== */
+
+:root {
+    --bg-main: #08080a;
+    --bg-dark-structural: #0d0e12;
+    --bg-card: #121318;
+    --dark-gray: #1a1c23;
+    --text-white: #ffffff;
+    --text-muted-gray: #8a8d98;
+    
+    --accent-blue-neon: #00d2ff;
+    --accent-green-neon: #107c10;
+    --accent-red-neon: #ff3344;
+	--neon-green: #82cd00;
+
+    --font-orbitron: 'Orbitron', sans-serif;
+    --font-exo: 'Exo 2', sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    font-family: var(--font-exo);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.text-neon-green { color: var(--neon-green) !important; }
+
+/*navegacion*/
+.navbar-brand {
+    position: relative;
+    display: inline-block;
+    z-index: 10;     /* Lo pone por encima del fondo del navbar */
+    width: 150px;    /* Reserva el espacio horizontal para que el menú no se encime */
+    height: 50px;    /* Mantiene la altura oficial del navbar */
+}
+
+.nav-logo {
+    position: absolute;
+    top: -85px;      /* Lo sube un poquito para centrar el cuerpo del control */
+    left: 0;
+    height: 300px;   /* ¡Aumenta este número para hacerlo tan grande como quieras! */
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 5px 10px rgba(0, 0, 0, 0.7)); /* Sombra para que resalte sobre el fondo */
+}
+
+
+.navbar-nav .nav-link {
+    color: #ffffff;
+    transition: color 0.3s ease;
+    padding: 0.5rem 1.2rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--neon-green);
+}
+
+.badge-xs {
+    font-size: 0.65rem;
+    padding: 0.25em 0.45em;
+}
+
+.icon-hover {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+.icon-hover:hover {
+    color: var(--neon-green) !important;
+    transform: scale(1.1);
+}
+
+/*FInaliza*/
+
+.bg-blur-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -2;
+    background: radial-gradient(circle at 10% 20%, rgba(0, 136, 204, 0.15), transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(16, 124, 16, 0.12), transparent 50%),
+                url('CatIMG/FONDO.jpeg') no-repeat center center,
+                var(--bg-main);
+    background-size: cover;
+    filter: blur(60px);
+    transform: scale(1.1);
+}
+
+/* Encabezado */
+.catalog-header {
+    /* En vez de un color sólido, hacemos que se desvanezca hacia el fondo de tu página */
+    background: linear-gradient(180deg, rgba(13, 14, 18, 0.95) 0%, rgba(13, 14, 18, 0.4) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 4px; /* Un extra de espacio abajo para que respire el título */
+}
+
+.main-title {
+    font-family: var(--font-orbitron);
+    font-weight: 900;
+    font-size: 1.5rem;
+    letter-spacing: 0.2em;
+    color: var(--text-white);
+}
+
+/* ==========================================================================
+   MÓDULO DE LOGO CON RECORTE ABSOLUTO CONTROLADO
+   ========================================================================== */
+.brand-logo-area {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Corrección de selector (.logo-img) y calibración fina */
+.logo-img {
+    position: absolute;
+    top: -30px;         /* Sube la imagen para ocultar el bloque negro superior */
+    left: -45px;         /* Desplaza lateralmente para centrar el control y el texto */
+    height: 200px;       /* Tamaño de escala para que se distingan las letras pequeñas */
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 3px 8px rgba(0, 0, 0, 0.8));
+}
+
+/* Títulos de sección lineales */
+.section-title-border-blue { border-left: 3px solid var(--accent-blue-neon); padding-left: 10px; font-family: var(--font-orbitron); }
+.section-title-border-green { border-left: 3px solid var(--accent-green-neon); padding-left: 10px; font-family: var(--font-orbitron); }
+.section-title-border-red { border-left: 3px solid var(--accent-red-neon); padding-left: 10px; font-family: var(--font-orbitron); }
+
+/* Módulo de Tarjetas (Fijo) */
+.game-card {
+    background-color: var(--bg-card) !important;
+    border: 1px solid rgba(255, 255, 255, 0.04) !important;
+    border-radius: 4px !important;
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-img-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background-color: var(--bg-main);
+}
+
+.card-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Colores temáticos para los precios */
+.price-swicth {
+    color: var(--accent-blue-neon) !important;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.2);
+	font-family: var(--font-exo); 
+	font-weight: 600; font-size: 1.15rem;
+}
+
+.price-xbox {
+    color: var(--accent-green-neon) !important;
+    text-shadow: 0 0 10px rgba(16, 124, 16, 0.2);
+	font-family: var(--font-exo); 
+	font-weight: 600; font-size: 1.15rem;
+}
+
+.price-playstation {
+    color: var(--accent-red-neon) !important;
+    text-shadow: 0 0 10px rgba(255, 51, 68, 0.2);
+	font-family: var(--font-exo); 
+	font-weight: 600; font-size: 1.15rem;
+}
+
+.game-card:hover { transform: translateY(-4px); }
+.game-title { font-family: var(--font-orbitron); font-weight: 700; font-size: 0.95rem; }
+.badge-platform { background-color: var(--dark-gray); color: var(--text-muted-gray); font-size: 0.65rem; padding: 4px 8px; border-radius: 2px; }
+.btn-action-buy { background-color: transparent; border: 1px solid transparent; border-radius: 3px; padding: 6px 12px; color: var(--text-white); transition: all 0.2s ease; }
+
+.border-accent-blue:hover { border-color: rgba(0, 210, 255, 0.3) !important; box-shadow: 0 10px 25px rgba(0, 210, 255, 0.08); }
+.btn-blue { border-color: rgba(0, 210, 255, 0.2); color: var(--accent-blue-neon); }
+.btn-blue:hover { background-color: var(--accent-blue-neon); color: var(--bg-main); box-shadow: 0 0 12px rgba(0, 210, 255, 0.4); }
+
+.border-accent-green:hover { border-color: rgba(16, 124, 16, 0.4) !important; box-shadow: 0 10px 25px rgba(16, 124, 16, 0.08); }
+.btn-green { border-color: rgba(16, 124, 16, 0.3); color: var(--accent-green-neon); }
+.btn-green:hover { background-color: var(--accent-green-neon); color: var(--text-white); box-shadow: 0 0 12px rgba(16, 124, 16, 0.4); }
+
+.border-accent-red:hover { border-color: rgba(255, 51, 68, 0.3) !important; box-shadow: 0 10px 25px rgba(255, 51, 68, 0.08); }
+.btn-red { border-color: rgba(255, 51, 68, 0.2); color: var(--accent-red-neon); }
+.btn-red:hover { background-color: var(--accent-red-neon); color: var(--text-white); box-shadow: 0 0 12px rgba(255, 51, 68, 0.4); }
+
+@media (max-width: 575.98px) {
+    .main-title { font-size: 1.25rem; }
+    .game-title { font-size: 0.9rem; }
+}
